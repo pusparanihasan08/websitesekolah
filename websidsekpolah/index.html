@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sekolah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <h1>SEKOLAH HARAPAN BANGSA</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#guru">Guru & Staf</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- BERANDA -->
+    <section id="home" class="section">
+        <h2>Selamat Datang di Sekolah Harapan Bangsa</h2>
+        <p>Mencetak generasi unggul, cerdas, dan berkarakter.</p>
+    </section>
+
+    <!-- DAFTAR GURU -->
+    <section id="guru" class="section">
+        <h2>Guru & Staf</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="img/guru1.jpg" alt="Guru">
+                <h3>Bapak Andi - Kepala Sekolah</h3>
+            </div>
+
+            <div class="card">
+                <img src="img/guru2.jpg" alt="Guru">
+                <h3>Ibu Siti - Guru Matematika</h3>
+            </div>
+
+            <div class="card">
+                <img src="img/guru3.jpg" alt="Guru">
+                <h3>Bapak Rizal - Guru Olahraga</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI -->
+    <section id="galeri" class="section">
+        <h2>Galeri Kegiatan</h2>
+        <div class="galeri-grid">
+            <img src="img/acara1.jpg">
+            <img src="img/acara2.jpg">
+            <img src="img/acara3.jpg">
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="section">
+        <h2>Kontak Kami</h2>
+        <form id="kontakForm">
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan Anda" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+        <p id="pesan"></p>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
